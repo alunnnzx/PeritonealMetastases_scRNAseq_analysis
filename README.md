@@ -1,6 +1,6 @@
 # Peritoneal Metastases scRNA-seq Analysis
 
-This repository contains the analysis pipeline for single-cell RNA sequencing (scRNA-seq) data from peritoneal metastases samples, focusing on carcinoma samples and the analysis of S100A10 and SERPINE1 gene expression patterns.
+This repository contains the analysis pipeline for single-cell RNA sequencing (scRNA-seq) data from peritoneal metastases samples, focusing on carcinoma samples and the analysis of S100A10 and SERPINE1 gene expression patterns. The raw and processed single-cell RNA sequencing data generated in this study have been deposited in the Gene Expression Omnibus (GEO) under accession number GSE305534. 
 
 ## Overview
 
@@ -10,8 +10,6 @@ This analysis pipeline performs comprehensive scRNA-seq analysis including:
 - Differential expression analysis
 - Gene expression pattern analysis (S100A10, SERPINE1)
 - Fibroblast subpopulation analysis
-- Cell-cell communication analysis
-- Trajectory analysis
 
 ## Repository Structure
 
@@ -161,6 +159,7 @@ fibroblast_results <- main_fibroblast_analysis(annotated_data, "output/")
   - Cell-cell communication analysis using CellChat
 
 ## Data Requirements
+The raw and processed single-cell RNA sequencing data generated in this study have been deposited in the Gene Expression Omnibus (GEO) under accession number GSE305534. 
 
 ### Input Data Format
 
